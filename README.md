@@ -140,4 +140,26 @@ Please adhere to this project's `code of conduct`.
 
 [MIT](https://choosealicense.com/licenses/mit/)
 
+## Workflow Demonstration
+This change was added using the GitFlow feature branch workflow.
+
+feature/product-search-improvements
+## Shopping Cart Improvements
+- Improved cart UI
+- Added quantity validation
+
+This change demonstrates Trunk-Based workflow with a short-lived branch.
+
+trunk-based-experiment
+
+
+
+"force branch protection ci" 
+
+Hotfix: minor production bug fix
+
+## CI Status
+
+This project uses GitHub Actions with Trunk-Based Development.
+All changes are merged directly into `main` after passing CI.
 
